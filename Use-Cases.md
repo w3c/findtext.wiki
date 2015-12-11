@@ -12,7 +12,7 @@ Using URL fragments, fragmentions, or Web Annotation Selectors, one resource may
 
 Who would use this?
 * http://answers.livefyre.com/product/app-gallery/sidenotes/ ([launch post](http://blog.livefyre.com/say-hello-to-sidenotes/))
-** Prior research on fuzzy anchoring without FindText: http://blog.livefyre.com/architecting-sidenotes/
+  * [Prior research on fuzzy anchoring without FindText](http://blog.livefyre.com/architecting-sidenotes/)
 * https://hypothes.is/
 
 ### Page Search
